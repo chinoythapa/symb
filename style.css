@@ -1,0 +1,15 @@
+body{
+    background-color: saddlebrown;
+    text-align: center;
+}
+img{
+    width: 350px;
+}
+p{
+    font-size: 3rem;
+    color: rgb(114, 5, 73);
+    background-color: pink;
+    border-radius: 70px;
+    padding: 16px;
+    border:  10px dashed dodgerblue;
+}
